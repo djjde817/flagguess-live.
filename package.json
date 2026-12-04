@@ -1,0 +1,10 @@
+{
+  "name":"flagguess-live",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "description":"Угадай флаг — TikTok LIVE quiz web app",
+  "scripts":{"start":"node server.js"},
+  "engines":{"node":">=20"},
+  "dependencies":{"better-sqlite3":"^11.8.1","express":"^4.21.2","socket.io":"^4.8.1","tiktok-live-connector":"^2.5.0"}
+}
